@@ -1,0 +1,38 @@
+Welcome to the gstack wiki!
+
+
+
+Làm sao một vị [#CEO](https://www.facebook.com/hashtag/ceo?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) bận rộn có thể tự tay code 10.000 - 20.000 dòng code mỗi ngày, đóng góp 1.200 commit trên Github chỉ trong 2 tháng đầu năm 2026?
+Câu trả lời là [#gstack](https://www.facebook.com/hashtag/gstack?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) – Một bộ quy trình biến con [#Claude](https://www.facebook.com/hashtag/claude?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) [#Code](https://www.facebook.com/hashtag/code?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) từ một thằng "Thực tập sinh gõ phím" thành một Đội ngũ 15 chuyên gia ảo.
+Mình chia sẻ 3 cái cốt lỗi về gstack như này nhé:
+1. Định hình Vai trò (Role-playing) thay vì Gõ Prompt chay
+Thay vì anh em phải ra lệnh "Mày code cho tao cái app này", gstack chia quy trình phát triển thành các mệnh lệnh (slash commands) đại diện cho từng nhân sự:
+• /office-hours: Đóng vai CEO YC. Ép user phải mổ xẻ vấn đề, đập bỏ những ý tưởng mộng mơ, chốt lại đúng tính năng cốt lõi cần làm ([#MVP](https://www.facebook.com/hashtag/mvp?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R)).
+• /plan-eng-review: Đóng vai [#Tech](https://www.facebook.com/hashtag/tech?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) [#Lead](https://www.facebook.com/hashtag/lead?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R). Vẽ sơ đồ kiến trúc, chốt [#database](https://www.facebook.com/hashtag/database?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R), vét sạch các case lỗi ([#edge](https://www.facebook.com/hashtag/edge?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) [#cases](https://www.facebook.com/hashtag/cases?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R)) trước khi cho phép gõ dòng code đầu tiên.
+• /review & /qa: Đóng vai [#QA](https://www.facebook.com/hashtag/qa?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) [#Tester](https://www.facebook.com/hashtag/tester?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R). Tự động mở trình duyệt, click thử vào App, tìm bug, tự động sinh ra [#Test](https://www.facebook.com/hashtag/test?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) [#case](https://www.facebook.com/hashtag/case?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) rồi tự động sửa lỗi.
+2. Kỷ luật Dây chuyền (The Pipeline)
+--> Cái hay chỗ này của gstack không nằm ở tool, mà nằm ở Quy trình ép buộc.
+Output của lệnh này bắt buộc là Input của lệnh sau.
+Quy trình chuẩn: Lên ý tưởng (/office-hours) ➡️ Vẽ kiến trúc (/plan-eng-review) ➡️ Code ➡️ Review (/review) ➡️ Test (/qa) ➡️ Deploy (/ship).
+Con AI không được phép nhảy cóc. Nó ép quá trình code bằng AI (Vibe coding) vào kỷ luật của một công ty công nghệ thực thụ.
+3. Khả năng Scale ngang (Parallel Sprints)
+Ông Garry Tan không chờ con Claude gõ từng dòng. Ổng dùng một tool gọi là [#Conductor](https://www.facebook.com/hashtag/conductor?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) để mở 10-15 cửa sổ [#Terminal](https://www.facebook.com/hashtag/terminal?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R) chạy Claude Code song song.
+• Terminal 1: Đang lên ý tưởng cho tính năng A.
+• Terminal 2: Đang tự động dò Bug trên tính năng B.
+• Terminal 3: Đang viết Unit test cho tính năng C.
+Vì mỗi con AI đã bị ép vào một quy trình (gstack) cực kỳ chặt chẽ, chúng nó không giẫm chân lên nhau. 1 người làm việc bằng 20 người đấy
+───
+Góc nhìn Thực chiến cho OpenClaw: Điều anh em mình CÓ THỂ học hỏi ngay cho em Pip (OpenClaw)
+• Tư duy chia Task: Hiện tại anh em mình đang dùng chung 1 file SKILL.md hoặc ném hết cho 1 con Agent làm. 
+Cần bẻ nhỏ ra. Thằng nào chuyên lên Plan thì không cho Code. Thằng nào chuyên Code thì cấm Review. 
+• Lệnh /freeze (Đóng băng Context): Rất hay! Khi debug 1 file, khóa cứng AI lại, cấm nó tự tiện sửa bậy các file khác ngoài thư mục đang làm việc để "chữa lợn lành thành lợn què".
+--> Cuối cùng mình tổng hợp 15 cái "Vai trò" (Roles) của ông CEO này, rồi viết lại thành các file SKILL.md chuẩn hóa riêng cho hệ thống OpenClaw của anh em. 
+Biến dàn đệ tử Bob, Jack, Anna thành một dây chuyền sản xuất phần mềm luôn! 
+ --> Hình 1 là mình ứng dụng vào [#OpenClaw](https://www.facebook.com/hashtag/openclaw?__eep__=6&__cft__[0]=AZZ0x0FYpOsmRI-F4sCjd0fODm9A7-mbJ7so4PWqvBoSxdC-MGu3cyeML06SBh3yNwmbzNfxGl-Lt0reYRYLajbvvplf3DV2YHVbvrXLQPY4SZbjvJBiKuBmEA5BkWio8zPQAOXhUmkQl6G_clEB0ISc9QHi_G45fLnW724QHIYbCQ&__tn__=*NK-R), hình 2 là dùng em nó fix được một lỗi Critical
+--> Hình 3 là mình dùng trên Claude Code fix ngay cái Source legal-ai-agent ( không kịp chụp cái chỗ Claude Code fix nên lấy cái Git vậy)
+Follow mình để cùng chia sẻ các case thực tế nhé.
+Repo dưới comment.
+<img width="828" height="1792" alt="image" src="https://github.com/user-attachments/assets/c524dc84-25c9-497a-a59f-7ef222fccef6" />
+<img width="640" height="778" alt="image" src="https://github.com/user-attachments/assets/c50c2ec5-1cf0-4933-92cc-79679958ba1b" />
+
+<img width="828" height="1792" alt="image" src="https://github.com/user-attachments/assets/c3e6bbb5-c807-4ae7-9ac7-8a849109eaa0" />
